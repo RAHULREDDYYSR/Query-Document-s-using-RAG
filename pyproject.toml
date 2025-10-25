@@ -1,0 +1,14 @@
+[project]
+name = "query-documents-using-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.2.1",
+    "load-dotenv>=0.1.0",
+    "openai>=2.6.1",
+    "pypdf2>=3.0.1",
+    "streamlit>=1.50.0",
+    "uuid>=1.30",
+]
